@@ -1,0 +1,6 @@
+framework module FifthSDK {
+  umbrella header "FifthSDK.h"
+  export *
+
+  module * { export * }
+}

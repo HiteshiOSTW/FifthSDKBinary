@@ -1,0 +1,92 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "FifthSDK",
+    "printedName": "FifthSDK",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "FifthSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FifthSDK",
+        "printedName": "FifthSDK",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FifthSDK",
+                "printedName": "FifthSDK.FifthSDK",
+                "usr": "s:8FifthSDKAAC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8FifthSDKAACABycfc",
+            "mangledName": "$s8FifthSDKAACABycfc",
+            "moduleName": "FifthSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "fifthSDKInstall",
+            "printedName": "fifthSDKInstall()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8FifthSDKAAC15fifthSDKInstallyyF",
+            "mangledName": "$s8FifthSDKAAC15fifthSDKInstallyyF",
+            "moduleName": "FifthSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:8FifthSDKAAC",
+        "mangledName": "$s8FifthSDKAAC",
+        "moduleName": "FifthSDK",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": []
+}
